@@ -4,18 +4,14 @@
   "username": "vishnu-s-tripathi06",
   "unit": "submissions",
   "status": "ok",
-  "generatedAt": "2027-01-01T11:51:57.160Z",
+  "generatedAt": "2027-01-02T10:51:33.522Z",
   "range": {
-    "start": "2026-01-02",
-    "end": "2027-01-01"
+    "start": "2026-01-03",
+    "end": "2027-01-02"
   },
   "total": 162,
   "activeDays": 54,
   "days": [
-    {
-      "date": "2026-01-02",
-      "count": 0
-    },
     {
       "date": "2026-01-03",
       "count": 0
@@ -1470,6 +1466,10 @@
     },
     {
       "date": "2027-01-01",
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
       "count": 0
     }
   ]
